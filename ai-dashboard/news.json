@@ -1,0 +1,53 @@
+{
+  "checked": "2026-12-21",
+  "items": [
+    {
+      "source": "Google DeepMind",
+      "category": "연구",
+      "date": "2026-12-18",
+      "title": "제미나이 헬륨, 모델의 속도와 성능을 함께 비교하려면?",
+      "summary": "구글이 대규모 작업의 처리 효율을 강조한 모델을 공개했다. 지식 증류 실험에서도 정확도와 한 건당 추론 시간을 함께 기록해 보자.",
+      "url": "https://blog.google/intl/ko-kr/company-news/technology/introducing-gemini-helium-kr/"
+    },
+    {
+      "source": "OpenAI",
+      "category": "개발",
+      "date": "2026-12-18",
+      "title": "보고 들으면서 대화하는 GPT-Live-1.2 공개",
+      "summary": "영상과 음성을 동시에 처리하는 대화 모델이 나왔다. 챗봇이 말하는 도중 사용자가 끼어들면 언제 응답을 멈춰야 할지 생각해 보자.",
+      "url": "https://openai.com/ko-KR/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "source": "Hugging Face",
+      "category": "진로",
+      "date": "2026-12-16",
+      "title": "AI 개발자가 알아야 할 공개형·폐쇄형 모델의 보안 쟁점",
+      "summary": "허깅페이스가 모델 공개와 보안에 관한 논의를 시작했다. 학교 서비스를 만든다면 어떤 데이터와 코드를 공개할 수 있을지 정리해 보자.",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+    },
+    {
+      "source": "Google",
+      "category": "개발",
+      "date": "2026-12-14",
+      "title": "제미나이 에이전트가 개인 맞춤형 작업을 처리하는 방법",
+      "summary": "사용자 맥락을 활용해 작업을 돕는 에이전트를 소개한다. 일정 관리 기능에서 자동으로 처리할 일과 사용자 확인이 필요한 일을 나눠 보자.",
+      "url": "https://blog.google/intl/ko-kr/company-news/technology/new-gemini-agent-kr/"
+    },
+    {
+      "source": "Hugging Face",
+      "category": "학습",
+      "date": "",
+      "title": "작은 언어 모델을 직접 미세 조정하는 무료 실습",
+      "summary": "Smol Course로 모델과 데이터셋을 고르는 단계부터 살펴보자. 실습 전후에 같은 질문을 넣어 답변의 변화를 비교해 볼 수 있다.",
+      "url": "https://github.com/huggingface/smol-course/blob/main/units/en/unit0/1.mdx"
+    },
+    {
+      "source": "연세대학교 입학처",
+      "category": "진로",
+      "date": "",
+      "title": "2028학년도 전공연계과목 선택 가이드",
+      "summary": "자연계열의 기하·미적분Ⅱ 권장 내용과 전공연계과목 평가 원칙을 확인해 보자.",
+      "url": "https://www2.yonsei.ac.kr/entrance/plan/2028_guide.pdf"
+    }
+  ]
+}
