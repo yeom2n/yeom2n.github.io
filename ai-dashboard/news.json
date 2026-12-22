@@ -1,6 +1,30 @@
 {
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "items": [
+    {
+      "source": "전자신문",
+      "category": "진로",
+      "date": "2026-09-01",
+      "title": "대학생 평가단은 수업에 쓸 생성형 AI를 어떻게 검증했을까?",
+      "summary": "재학생 40명이 새 AI 플랫폼을 실제 학습 환경에서 시험하고 개선 의견을 냈다. 두 모델에 같은 코딩 문제를 주고 정답 여부, 설명의 명확성, 오류 수정 능력을 따로 평가해 보자.",
+      "url": "https://n.news.naver.com/article/030/0003462088"
+    },
+    {
+      "source": "arXiv",
+      "category": "연구",
+      "date": "2026-12-13",
+      "title": "연합학습에서 주고받는 데이터를 압축하면 통신량이 얼마나 줄까?",
+      "summary": "참여자별 학습 결과에 서로 다른 가중치를 주는 방식에 통신 압축을 결합한 연구다. 압축을 적용한 경우와 적용하지 않은 경우에 같은 정확도에 도달할 때까지 전송한 총바이트를 비교해 보자.",
+      "url": "https://arxiv.org/abs/2612.20567"
+    },
+    {
+      "source": "Google AI Edge",
+      "category": "학습",
+      "date": "",
+      "title": "코랩에서 손글씨 분류 모델을 8비트로 줄여 보기",
+      "summary": "MNIST로 학습한 모델의 가중치와 활성화 값을 32비트 실수에서 8비트 정수로 바꾸는 실습이다. 변환 전후의 파일 크기와 정확도를 기록하고, 예측이 달라진 숫자만 모아 어떤 모양에서 차이가 컸는지 살펴보자.",
+      "url": "https://ai.google.dev/edge/litert/models/post_training_integer_quant"
+    },
     {
       "source": "MBC",
       "category": "연구",
