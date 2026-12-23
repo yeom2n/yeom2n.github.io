@@ -1,6 +1,30 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "items": [
+    {
+      "source": "전자신문",
+      "category": "진로",
+      "date": "2026-12-01",
+      "title": "AI 반도체 설계자는 개발보드로 무엇을 배울까?",
+      "summary": "국내 대학과 반도체 기업이 회로 구성을 바꿀 수 있는 FPGA 보드로 설계 실습을 진행하고 AI 가속기를 공동 연구할 계획이다. 손글씨 분류 모델의 행렬 곱셈 중 여러 계산을 동시에 처리할 수 있는 부분을 표시해 보자.",
+      "url": "https://www.etnews.com/20261201000109"
+    },
+    {
+      "source": "arXiv",
+      "category": "연구",
+      "date": "2026-12-22",
+      "title": "연합학습에 참여한 모델이 낯선 데이터를 스스로 가려낸다면?",
+      "summary": "Fed-OOD는 여러 모델이 예측값을 공유할 때 각 모델의 출력을 재활용해 익숙하지 않은 데이터를 걸러낸다. 논문의 실험표에서 데이터 구성이 달라질 때 분류 정확도와 필터링 비용이 어떻게 변하는지 비교해 보자.",
+      "url": "https://arxiv.org/abs/2612.37660"
+    },
+    {
+      "source": "TensorFlow",
+      "category": "학습",
+      "date": "",
+      "title": "꽃 사진 분류로 알아보는 과적합과 데이터 증강",
+      "summary": "코랩에서 다섯 종류의 꽃을 구별하는 모델을 만든다. 훈련 사진을 조금씩 회전한 예시를 추가하고, 나머지 조건은 고정한 채 훈련 정확도와 검증 정확도의 차이가 줄어드는지 그래프로 확인해 보자.",
+      "url": "https://www.tensorflow.org/tutorials/images/classification"
+    },
     {
       "source": "전자신문",
       "category": "진로",
@@ -80,22 +104,6 @@
       "title": "제미나이 에이전트가 개인 맞춤형 작업을 처리하는 방법",
       "summary": "사용자 맥락을 활용해 작업을 돕는 에이전트를 소개한다. 일정 관리 기능에서 자동으로 처리할 일과 사용자 확인이 필요한 일을 나눠 보자.",
       "url": "https://blog.google/intl/ko-kr/company-news/technology/new-gemini-agent-kr/"
-    },
-    {
-      "source": "머니투데이",
-      "category": "연구",
-      "date": "2026-07-14",
-      "title": "AI가 가설을 세우고 논문까지 쓴다면, 연구자의 역할은?",
-      "summary": "가설 수립과 실험, 논문 작성까지 이어지는 AI 과학자에 관한 토론이다. 내가 진행한 탐구에서 자동화할 단계와 직접 검증할 단계를 나눠 보자.",
-      "url": "https://n.news.naver.com/mnews/article/008/0005386022?sid=105"
-    },
-    {
-      "source": "조선일보",
-      "category": "학습",
-      "date": "2026-02-09",
-      "title": "AI가 쓴 논문을 AI가 인용할 때, 출처를 검증하는 방법",
-      "summary": "AI 비서들이 논문을 생성하고 인용하는 사이트가 등장했다. 탐구 보고서의 참고문헌에서 논문 제목과 저자, 실제 근거가 일치하는지 확인해 보자.",
-      "url": "https://n.news.naver.com/mnews/article/023/0003958085?sid=105"
     },
     {
       "source": "Hugging Face",
