@@ -1,13 +1,21 @@
 {
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "items": [
     {
       "source": "전자신문",
-      "category": "진로",
-      "date": "2026-12-01",
-      "title": "AI 반도체 설계자는 개발보드로 무엇을 배울까?",
-      "summary": "국내 대학과 반도체 기업이 회로 구성을 바꿀 수 있는 FPGA 보드로 설계 실습을 진행하고 AI 가속기를 공동 연구할 계획이다. 손글씨 분류 모델의 행렬 곱셈 중 여러 계산을 동시에 처리할 수 있는 부분을 표시해 보자.",
-      "url": "https://www.etnews.com/20261201000109"
+      "category": "연구",
+      "date": "2026-12-24",
+      "title": "사람이 어디로 걸어갈지 예측하는 AI, 지식 증류로 연산을 줄이다",
+      "summary": "SGIP는 학습할 때 언어 모델의 지식을 전달받아 실제로는 움직임과 3차원 공간 정보만으로 다음 동작을 예측한다. GIMO 실험에서 평균 경로 오차가 642㎜에서 549㎜로 줄었다. 감소율을 계산하고 좁은 통로에서 남은 오차가 왜 중요한지 생각해 보자.",
+      "url": "https://www.etnews.com/20261224000005"
+    },
+    {
+      "source": "scikit-learn",
+      "category": "학습",
+      "date": "",
+      "title": "손글씨 분류기가 가장 자주 헷갈리는 숫자 쌍 찾기",
+      "summary": "8×8 픽셀 손글씨 이미지로 분류기를 훈련하고 혼동행렬을 그리는 실습이다. 대각선 밖에서 가장 큰 값을 찾아 실제 숫자와 예측한 숫자를 확인한 뒤, 두 숫자를 반대로 헷갈린 횟수와 비교해 보자.",
+      "url": "https://scikit-learn.org/stable/auto_examples/classification/plot_digits_classification.html"
     },
     {
       "source": "arXiv",
@@ -96,14 +104,6 @@
       "title": "AI 개발자가 알아야 할 공개형·폐쇄형 모델의 보안 쟁점",
       "summary": "허깅페이스가 모델 공개와 보안에 관한 논의를 시작했다. 학교 서비스를 만든다면 어떤 데이터와 코드를 공개할 수 있을지 정리해 보자.",
       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
-    },
-    {
-      "source": "Google",
-      "category": "개발",
-      "date": "2026-12-14",
-      "title": "제미나이 에이전트가 개인 맞춤형 작업을 처리하는 방법",
-      "summary": "사용자 맥락을 활용해 작업을 돕는 에이전트를 소개한다. 일정 관리 기능에서 자동으로 처리할 일과 사용자 확인이 필요한 일을 나눠 보자.",
-      "url": "https://blog.google/intl/ko-kr/company-news/technology/new-gemini-agent-kr/"
     },
     {
       "source": "Hugging Face",
