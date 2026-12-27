@@ -1,13 +1,21 @@
 {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "items": [
     {
       "source": "전자신문",
-      "category": "연구",
-      "date": "2026-12-23",
-      "title": "과학 AI-랩이 실험 설계를 도울 때 연구자가 확인할 일은?",
-      "summary": "과학기술정보통신부가 가설 설정부터 데이터 정제와 결과 분석까지 돕는 AI 도구를 공개했다. 이미지 밝기가 분류 정확도에 미치는 영향을 실험한다면, AI가 제안한 설계에서 밝기 외에 달라지는 조건이 없는지 점검해 보자.",
-      "url": "https://www.etnews.com/20261223000247"
+      "category": "개발",
+      "date": "2026-12-27",
+      "title": "‘모두의 AI’에 공공·민간 서비스를 연결하면 무엇을 검증해야 할까?",
+      "summary": "정부가 2027년 초부터 ‘모두의 AI’와 연계할 AI 에이전트의 개발과 실증을 지원할 계획이다. 열차 예매를 예로 들어 시간표 조회와 결제에 각각 어떤 정보가 필요한지, 어느 단계에서 사용자 확인을 받아야 할지 설계해 보자.",
+      "url": "https://www.etnews.com/20261227000004"
+    },
+    {
+      "source": "TensorFlow Federated",
+      "category": "학습",
+      "date": "",
+      "title": "연합학습에서 개인정보 보호용 잡음을 늘리면 정확도는 어떻게 달라질까?",
+      "summary": "공개 손글씨 데이터 EMNIST로 참여자 한 명의 영향력을 제한하고 잡음을 더하는 차등 개인정보 보호 실습이다. 한 라운드에 참여하는 기기를 50대로 고정하고 잡음 배율별로 100라운드 동안의 정확도와 손실을 그래프로 비교해 보자.",
+      "url": "https://www.tensorflow.org/federated/tutorials/federated_learning_with_differential_privacy"
     },
     {
       "source": "Keras",
@@ -40,14 +48,6 @@
       "title": "사람이 어디로 걸어갈지 예측하는 AI, 지식 증류로 연산을 줄이다",
       "summary": "SGIP는 학습할 때 언어 모델의 지식을 전달받아 실제로는 움직임과 3차원 공간 정보만으로 다음 동작을 예측한다. GIMO 실험에서 평균 경로 오차가 642㎜에서 549㎜로 줄었다. 감소율을 계산하고 좁은 통로에서 남은 오차가 왜 중요한지 생각해 보자.",
       "url": "https://www.etnews.com/20261224000005"
-    },
-    {
-      "source": "scikit-learn",
-      "category": "학습",
-      "date": "",
-      "title": "손글씨 분류기가 가장 자주 헷갈리는 숫자 쌍 찾기",
-      "summary": "8×8 픽셀 손글씨 이미지로 분류기를 훈련하고 혼동행렬을 그리는 실습이다. 대각선 밖에서 가장 큰 값을 찾아 실제 숫자와 예측한 숫자를 확인한 뒤, 두 숫자를 반대로 헷갈린 횟수와 비교해 보자.",
-      "url": "https://scikit-learn.org/stable/auto_examples/classification/plot_digits_classification.html"
     },
     {
       "source": "arXiv",
