@@ -1,6 +1,22 @@
 {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "items": [
+    {
+      "source": "메트로신문",
+      "category": "연구",
+      "date": "2026-12-28",
+      "title": "똑버스는 지역마다 몇 대가 필요할까? AI로 수요 예측하기",
+      "summary": "경기교통공사가 운행 기록과 공공데이터로 지역별 수요를 예측해 차량 수와 배차 방식을 정하는 연구에 착수했다. 시간대별 평균 이용객 수만 쓸 때와 요일·날씨까지 반영할 때의 예측 오차를 같은 기간에 비교해 보자.",
+      "url": "https://www.metroseoul.co.kr/article/20261228500329"
+    },
+    {
+      "source": "Keras",
+      "category": "학습",
+      "date": "2020-05-31",
+      "title": "평소와 다른 신호를 찾아내는 AI, 경보 기준은 어디에 둘까?",
+      "summary": "코랩에서 정상 시계열을 복원하도록 오토인코더를 훈련하고, 원본과 복원값의 차이가 큰 구간을 찾는다. 경보 기준을 조금씩 낮추면서 잘못 울린 경보와 놓친 이상 구간의 수를 각각 기록해 보자.",
+      "url": "https://keras.io/examples/timeseries/timeseries_anomaly_detection/"
+    },
     {
       "source": "전자신문",
       "category": "개발",
@@ -40,14 +56,6 @@
       "title": "이미지 분류 모델에서 가장 오래 걸리는 연산 찾기",
       "summary": "PyTorch 프로파일러로 각 연산이 CPU를 사용한 시간을 측정한다. 같은 모델에 이미지를 한 번에 1장씩, 16장씩 넣고 하위 연산을 제외한 실행 시간 순위를 비교해 보자. 한 장당 처리 시간은 어떻게 달라질까?",
       "url": "https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html"
-    },
-    {
-      "source": "전자신문",
-      "category": "연구",
-      "date": "2026-12-24",
-      "title": "사람이 어디로 걸어갈지 예측하는 AI, 지식 증류로 연산을 줄이다",
-      "summary": "SGIP는 학습할 때 언어 모델의 지식을 전달받아 실제로는 움직임과 3차원 공간 정보만으로 다음 동작을 예측한다. GIMO 실험에서 평균 경로 오차가 642㎜에서 549㎜로 줄었다. 감소율을 계산하고 좁은 통로에서 남은 오차가 왜 중요한지 생각해 보자.",
-      "url": "https://www.etnews.com/20261224000005"
     },
     {
       "source": "arXiv",
@@ -96,14 +104,6 @@
       "title": "작은 모델도 큰 모델의 예측을 보고 배우면 더 정확해질까?",
       "summary": "지식 증류는 작은 모델이 정답과 함께 큰 모델의 예측 분포도 배우는 방법이다. 같은 구조의 작은 모델을 정답만으로 훈련한 경우와 비교해 정확도와 이미지 한 장당 처리 시간을 기록해 보자.",
       "url": "https://docs.pytorch.org/tutorials/beginner/knowledge_distillation_tutorial.html"
-    },
-    {
-      "source": "Hugging Face",
-      "category": "진로",
-      "date": "2026-12-16",
-      "title": "AI 개발자가 알아야 할 공개형·폐쇄형 모델의 보안 쟁점",
-      "summary": "허깅페이스가 모델 공개와 보안에 관한 논의를 시작했다. 학교 서비스를 만든다면 어떤 데이터와 코드를 공개할 수 있을지 정리해 보자.",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
     },
     {
       "source": "Hugging Face",
