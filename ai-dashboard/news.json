@@ -1,6 +1,30 @@
 {
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "items": [
+    {
+      "source": "전자신문",
+      "category": "연구",
+      "date": "2026-12-29",
+      "title": "자율주행 AI 연구팀이 영상 30만 개 중 1,400개를 고른 이유",
+      "summary": "국내 연구팀이 주행 영상 약 30만 개에서 드물지만 안전에 중요한 장면 약 1,400개를 골랐다. 같은 수의 영상을 무작위로 뽑아 학습한 모델과 비교한다면, 전체 주행 점수와 드문 상황에서의 실패율을 왜 따로 봐야 할까?",
+      "url": "https://www.etnews.com/20261229000156"
+    },
+    {
+      "source": "arXiv",
+      "category": "연구",
+      "date": "2026-12-27",
+      "title": "연합학습에서 압축으로 빠진 정보를 조금씩 잊으면 어떤 일이 생길까?",
+      "summary": "기기가 전송하지 못한 값을 저장했다가 다음 학습에 반영할 때, 저장된 값이 줄어들면 추정치가 한쪽으로 치우칠 수 있다는 연구다. 매번 남은 값을 전부 이월할 때와 90%만 이월할 때의 누적 오차를 표로 비교해 보자.",
+      "url": "https://arxiv.org/abs/2612.43280"
+    },
+    {
+      "source": "scikit-learn",
+      "category": "학습",
+      "date": "",
+      "title": "자전거 대여 기록을 무작위로 섞으면 예측이 더 잘 맞아 보이는 이유",
+      "summary": "시간별 자전거 대여량으로 수요를 예측하는 공식 실습이다. 데이터를 무작위로 나눌 때와 과거로 학습해 미래를 예측할 때의 평균 절대 백분율 오차를 비교하고, 버스 배차 예측에 어느 방식이 적합할지 설명해 보자.",
+      "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_time_series_lagged_features.html"
+    },
     {
       "source": "메트로신문",
       "category": "연구",
@@ -34,36 +58,12 @@
       "url": "https://www.tensorflow.org/federated/tutorials/federated_learning_with_differential_privacy"
     },
     {
-      "source": "Keras",
-      "category": "학습",
-      "date": "2021-09-10",
-      "title": "사진을 조금 잘라도 원본을 찾을 수 있을까?",
-      "summary": "코랩에서 이미지의 특징을 비교해 거의 같은 사진을 찾는 실습이다. 원본 사진의 가장자리를 10%, 20%, 30%씩 잘라 각각 검색해 보자. 원본이 상위 5개 결과에 남는 비율을 기록하면 잘라낸 범위에 따른 차이를 볼 수 있다.",
-      "url": "https://keras.io/examples/vision/near_dup_search/"
-    },
-    {
-      "source": "전자신문",
-      "category": "연구",
-      "date": "2026-12-24",
-      "title": "180도 돌려도 같은 탁자, AI는 어느 방향을 정답으로 볼까?",
-      "summary": "국내 연구진이 개발한 DORE는 3차원 물체의 방향별 확률을 지도로 표현해 여러 정답을 한 번에 예측한다. 표시가 없는 직사각형과 정사각형을 평면에서 한 바퀴 돌릴 때, 원래 모양과 겹치는 각도를 찾아 확률 지도의 봉우리 수를 예상해 보자.",
-      "url": "https://www.etnews.com/20261224000020"
-    },
-    {
       "source": "PyTorch",
       "category": "개발",
       "date": "2021-01-29",
       "title": "이미지 분류 모델에서 가장 오래 걸리는 연산 찾기",
       "summary": "PyTorch 프로파일러로 각 연산이 CPU를 사용한 시간을 측정한다. 같은 모델에 이미지를 한 번에 1장씩, 16장씩 넣고 하위 연산을 제외한 실행 시간 순위를 비교해 보자. 한 장당 처리 시간은 어떻게 달라질까?",
       "url": "https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html"
-    },
-    {
-      "source": "arXiv",
-      "category": "연구",
-      "date": "2026-12-22",
-      "title": "연합학습에 참여한 모델이 낯선 데이터를 스스로 가려낸다면?",
-      "summary": "Fed-OOD는 여러 모델이 예측값을 공유할 때 각 모델의 출력을 재활용해 익숙하지 않은 데이터를 걸러낸다. 논문의 실험표에서 데이터 구성이 달라질 때 분류 정확도와 필터링 비용이 어떻게 변하는지 비교해 보자.",
-      "url": "https://arxiv.org/abs/2612.37660"
     },
     {
       "source": "전자신문",
