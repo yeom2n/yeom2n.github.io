@@ -1,6 +1,22 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "items": [
+    {
+      "source": "전자신문",
+      "category": "연구",
+      "date": "2026-12-30",
+      "title": "처음부터 학습한 디퓨전 언어모델 ‘미르’ 공개",
+      "summary": "래블업이 기존 모델 가중치를 사용하지 않고 약 119억 매개변수의 디퓨전 언어모델을 처음부터 학습해 공개했다. 순차 생성과 디퓨전 생성을 비교하고, 같은 하드웨어에서 코드 완성 속도와 답변 품질을 함께 측정해 보자.",
+      "url": "https://www.etnews.com/20261230000366"
+    },
+    {
+      "source": "전자신문",
+      "category": "개발",
+      "date": "2026-12-30",
+      "title": "GPU와 국산 NPU를 함께 운영해 AI 추론 효율 높이기",
+      "summary": "국내 데이터센터 실증에서 GPU와 NPU에 작업을 나누고, NPU 장애 시 GPU로 요청을 전환하는 기술을 시험했다. 동일한 추론 요청을 장치별로 배분할 때 응답시간·전력당 토큰 생성량·장애 대응이 어떻게 달라지는지 탐구해 보자.",
+      "url": "https://www.etnews.com/20261230000420"
+    },
     {
       "source": "전자신문",
       "category": "연구",
@@ -26,28 +42,12 @@
       "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_time_series_lagged_features.html"
     },
     {
-      "source": "메트로신문",
-      "category": "연구",
-      "date": "2026-12-28",
-      "title": "똑버스는 지역마다 몇 대가 필요할까? AI로 수요 예측하기",
-      "summary": "경기교통공사가 운행 기록과 공공데이터로 지역별 수요를 예측해 차량 수와 배차 방식을 정하는 연구에 착수했다. 시간대별 평균 이용객 수만 쓸 때와 요일·날씨까지 반영할 때의 예측 오차를 같은 기간에 비교해 보자.",
-      "url": "https://www.metroseoul.co.kr/article/20261228500329"
-    },
-    {
       "source": "Keras",
       "category": "학습",
       "date": "2020-05-31",
       "title": "평소와 다른 신호를 찾아내는 AI, 경보 기준은 어디에 둘까?",
       "summary": "코랩에서 정상 시계열을 복원하도록 오토인코더를 훈련하고, 원본과 복원값의 차이가 큰 구간을 찾는다. 경보 기준을 조금씩 낮추면서 잘못 울린 경보와 놓친 이상 구간의 수를 각각 기록해 보자.",
       "url": "https://keras.io/examples/timeseries/timeseries_anomaly_detection/"
-    },
-    {
-      "source": "전자신문",
-      "category": "개발",
-      "date": "2026-12-27",
-      "title": "‘모두의 AI’에 공공·민간 서비스를 연결하면 무엇을 검증해야 할까?",
-      "summary": "정부가 2027년 초부터 ‘모두의 AI’와 연계할 AI 에이전트의 개발과 실증을 지원할 계획이다. 열차 예매를 예로 들어 시간표 조회와 결제에 각각 어떤 정보가 필요한지, 어느 단계에서 사용자 확인을 받아야 할지 설계해 보자.",
-      "url": "https://www.etnews.com/20261227000004"
     },
     {
       "source": "TensorFlow Federated",
